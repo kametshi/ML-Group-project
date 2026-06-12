@@ -1,0 +1,17 @@
+# Dataset (downloaded in Colab, never committed)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Kaggle creds
+kaggle.json
+
+# NOTE: best_model.pth IS committed here on purpose so the backend
+# (../backend/main.py loads ../ML/models/best_model.pth) works out of the box.
